@@ -1,5 +1,7 @@
 # cocoapods-podx
 
+面向 iOS 团队的 DevOps 工具集，用于管理 CocoaPods 依赖、协作开发多个 Git 仓库和自动化发布。
+
 `cocoapods-podx` 是面向团队 iOS DevOps 的技能库与 skill runtime。它把依赖治理、多仓库 Git、发布触发、AI 辅助分析和团队规则沉淀为可执行、可校验、可复用的 `podx` / `mgit` 技能体系。
 
 ## 能力范围
